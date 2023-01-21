@@ -6,7 +6,7 @@ Unleash your creativity - the cutting-edge language model that can help you writ
 
 ## Art 👩🏻‍🎤
 Experience the convenience of converting text into eye-catching images using OpenAI.
-[Visit an Eye-Catching Prompts](https://openart.ai/promptbook)
+[Visit Bunch of an Eye-Catching Prompts](https://openart.ai/promptbook)
 
 ## Online Marketer 👩🏻‍💼
 A skilled online business marketer utilizing ChatGPT technology to engage with potential customers and effectively pitch products or services.
