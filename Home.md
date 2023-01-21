@@ -1,4 +1,4 @@
-# ✨ Welcome to the Chatgpt-Prompts Wiki!
+# ✨ Welcome to the Gorgeous Chatgpt-Prompts Wiki!
 
 ## As a Checker ✅
 
