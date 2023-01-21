@@ -5,7 +5,7 @@ Unleash your creativity - the cutting-edge language model that can help you writ
 [Visit Collections of Prompts to Write Best Story](https://github.com/wqhadija/gorgeous-chatgpt-prompts)
 
 ## Art 👩🏻‍🎤
-Experience the convenience of converting text into eye-catching images using AI prompts.
+Experience the convenience of converting text into eye-catching images using OpenAI.
 [Visit an Eye-Catching Prompts](https://openart.ai/promptbook)
 
 ## Online Marketer 👩🏻‍💼
