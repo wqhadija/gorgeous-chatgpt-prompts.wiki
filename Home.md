@@ -10,5 +10,5 @@ Experience the convenience of converting text into eye-catching images using Ope
 
 ## Online Marketer 👩🏻‍💼
 A skilled online business marketer utilizing ChatGPT technology to engage with potential customers and effectively pitch products or services.
-[]()
+[Visit products exposure prompts](https://github.com/wqhadija/online-marketer-chatgpt-prompts)
 
