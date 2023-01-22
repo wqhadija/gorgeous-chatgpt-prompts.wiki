@@ -12,3 +12,5 @@ Experience the convenience of converting text into eye-catching images using Ope
 A skilled online business marketer utilizing ChatGPT technology to engage with potential customers and effectively pitch products or services.
 [Visit products exposure prompts](https://github.com/wqhadija/online-marketer-chatgpt-prompts)
 
+## Social Media Weekly Planner can be edit 🕵🏻
+Best Day with Best Time to Post Online [Visit here](https://www.canva.com/design/DAFYKY04XB0/fO8cgnqUc0xtGe_-mZTBhQ/edit?utm_content=DAFYKY04XB0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
