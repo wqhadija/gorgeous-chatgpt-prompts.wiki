@@ -1,5 +1,8 @@
 # ✨ Welcome to the Gorgeous Ai-Prompts Wiki!
 
+## For any field
+The act as with various type [Awesome ChatGPT Prompts](https://github.com/wqhadija/awesome-chatgpt-prompts)
+
 ## Write a Novel 📗
 Unleash your creativity - the cutting-edge language model that can help you write compelling and unique stories. With its advanced capabilities, you can easily create complex characters and intricate plotlines that will keep your readers engaged. Say goodbye to writer's block and hello to endless possibilities with ChatGPT.
 [Visit Collections of Prompts to Write Best Story](https://github.com/wqhadija/gorgeous-chatgpt-prompts)
