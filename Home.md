@@ -14,3 +14,6 @@ A skilled online business marketer utilizing ChatGPT technology to engage with p
 
 ## Social Media Weekly Planner can be edit 🕵🏻
 Best Day with Best Time to Post Online [Visit here](https://www.canva.com/design/DAFYKY04XB0/fO8cgnqUc0xtGe_-mZTBhQ/edit?utm_content=DAFYKY04XB0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+## Another prompts from Youtuber
+Best day ever [Visit here futuretools](https://www.futuretools.io/?tags=prompt-guides)
