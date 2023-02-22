@@ -22,4 +22,7 @@ A skilled online business marketer utilizing ChatGPT technology to engage with p
 Best Day with Best Time to Post Online [Visit here](https://www.canva.com/design/DAFYKY04XB0/fO8cgnqUc0xtGe_-mZTBhQ/edit?utm_content=DAFYKY04XB0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## ChatGPT prompts on Your xtension
-BAsed on category [Visit here](https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo/related)
+Based on category [Visit here](https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo/related)
+
+## Chat GPT prompts from Reddit
+Add on [Visit here](https://www.reddit.com/r/ChatGPTPromptGenius/)
